@@ -1,7 +1,7 @@
 # AI Loop Library MCP server
 
 Version 2.1.0. A read-only, local MCP server for the
-[AI Loop Library](https://ailooplibrary.com) and its 68 bounded work loops.
+[AI Loop Library](https://ailooplibrary.com) and its 73 bounded work loops.
 The calling agent uses its knowledge of the operator's project to choose a loop;
 the server supplies searchable specs, runnable protocols, and design checks.
 
