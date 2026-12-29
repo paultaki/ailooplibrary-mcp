@@ -45,7 +45,7 @@ Re-publish on every version bump. If the schema URL in server.json has rotated,
 
 ## 4. Listing copy (paste-ready)
 
-> **AI Loop Library** — read-only MCP server giving coding agents 68+ bounded,
+> **AI Loop Library** — read-only MCP server giving coding agents 73 bounded,
 > verifiable work loops (trigger, one change per round, same verification every
 > round, durable state, stop conditions, budgets, human gates). Browse the
 > whole catalog as a ~2k-token digest, shortlist loops for a goal with an
